@@ -148,6 +148,18 @@ var infoTemplates = []string{
 	"Distilling {model} → student acc {acc}%",
 	"Tracing {n} spans · flush in {ms} ms",
 	"Compiling kernels for sm_{sm}",
+	"Thinking … {tok} tokens of internal monologue",
+	"Reasoning depth {n} · branch factor {k}",
+	"Drafting response v{n} · {tok} tokens",
+	"Evaluating {n} candidate answers · best score {pct}%",
+	"Reconsidering approach · {n} steps backtracked",
+	"Aligning output with system policy · {pct}% compliance",
+	"Summarizing chain-of-thought → {tok} tokens",
+	"Reflecting on draft · confidence {pct}%",
+	"Planning tool calls · {n} steps queued",
+	"Retrieving long-term memory · {chunk} vectors recalled",
+	"Debating {n} hypotheses · weighting evidence",
+	"Analyzing user intent · {n} interpretations",
 }
 
 var debugTemplates = []string{
@@ -195,6 +207,16 @@ var taskTemplates = []string{
 	"Precompiling prompts",
 	"Sharding tensors (tp={n})",
 	"Rolling cache warming",
+	"Thinking … step {n}",
+	"Reasoning over prompt ({tok} tokens)",
+	"Chain-of-thought tracing ({n}/{k})",
+	"Planning tool calls ({n} steps)",
+	"Reflecting on draft · confidence {pct}%",
+	"Self-correcting response ({n} revisions)",
+	"Analyzing user intent",
+	"Retrieving long-term memory",
+	"Debating {n} hypotheses",
+	"Verifying answer with {tool}",
 }
 
 func (g *Generator) LogLine() (level, text string) {
