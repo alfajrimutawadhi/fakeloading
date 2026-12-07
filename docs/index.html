@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>fakeloading — fake AI loading screen for your terminal</title>
+  <meta name="description" content="fakeloading is a fake AI loading screen for your terminal: spinner, live progress bars, and plausible LLM/ML-ops logs. Perfect for demos, screencasts, talks, or looking busy. Single static binary for macOS, Linux, and Windows.">
+  <meta name="keywords" content="fake ai loading, fake loading screen, fake loading, terminal spinner, fake llm logs, fake progress bar, cli demo tool, golang tui, bubbletea">
+  <link rel="canonical" href="https://alfajrimutawadhi.github.io/fakeloading/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="fakeloading — fake AI loading screen for your terminal">
+  <meta property="og:description" content="Fake AI/LLM loading dashboard for your terminal: spinners, progress bars, and plausible ML-ops logs. Perfect for demos, screencasts, talks, or looking very busy.">
+  <meta property="og:url" content="https://alfajrimutawadhi.github.io/fakeloading/">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="fakeloading — fake AI loading screen for your terminal">
+  <meta name="twitter:description" content="Fake AI/LLM loading dashboard for your terminal: spinners, progress bars, and plausible ML-ops logs.">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "fakeloading",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "macOS, Linux, Windows",
+    "description": "Fake AI/LLM loading dashboard for your terminal — spinners, progress bars, and plausible ML-ops logs.",
+    "url": "https://alfajrimutawadhi.github.io/fakeloading/",
+    "downloadUrl": "https://github.com/alfajrimutawadhi/fakeloading/releases/latest",
+    "softwareVersion": "1.0.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": {
+      "@type": "Person",
+      "name": "alfajrimutawadhi",
+      "url": "https://github.com/alfajrimutawadhi"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0d1117; --fg: #c9d1d9; --muted: #8b949e; --accent: #3fb950;
+      --card: #161b22; --border: #30363d; --code: #0a0d12;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+      background: var(--bg); color: var(--fg); line-height: 1.6; padding: 2rem 1rem;
+    }
+    main { max-width: 860px; margin: 0 auto; }
+    h1 { font-size: 1.8rem; margin-bottom: .5rem; }
+    h1 span { color: var(--accent); }
+    .tagline { color: var(--muted); margin-bottom: 1.5rem; }
+    .term {
+      background: var(--code); border: 1px solid var(--border); border-radius: 8px;
+      padding: 1.25rem; font-size: .85rem; overflow-x: auto; white-space: pre;
+      margin: 1.5rem 0; color: var(--fg);
+    }
+    .term .bar { color: var(--accent); }
+    .term .dim { color: var(--muted); }
+    h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; border-bottom: 1px solid var(--border); padding-bottom: .25rem; }
+    pre {
+      background: var(--code); border: 1px solid var(--border); border-radius: 8px;
+      padding: 1rem; overflow-x: auto; font-size: .85rem; margin: .75rem 0;
+    }
+    code { color: var(--fg); }
+    ul { margin: .5rem 0 .5rem 1.25rem; }
+    li { margin: .25rem 0; }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block; background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; padding: .6rem 1.1rem; margin: .35rem .5rem .35rem 0; font-size: .9rem;
+    }
+    .btn:hover { border-color: #58a6ff; text-decoration: none; }
+    footer { margin-top: 3rem; color: var(--muted); font-size: .8rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1><span>fakeloading</span> — fake AI loading screen for your terminal</h1>
+  <p class="tagline">Fake AI/LLM loading views and process logs. Perfect for demos, screencasts, UI mockups, talks, or making it look like your machine is doing something very, very serious.</p>
+
+  <p>
+    <a class="btn" href="https://github.com/alfajrimutawadhi/fakeloading">★ View on GitHub</a>
+    <a class="btn" href="https://github.com/alfajrimutawadhi/fakeloading/releases/latest">⬇ Download binaries</a>
+  </p>
+
+  <div class="term" aria-label="fakeloading terminal output example">ai-processing · run 7f3a2c · ⣾        elapsed 00:03:12 · remaining 00:56:48
+
+Loading model weights llama-3.1-70b    <span class="bar">████████████░░░░░░░░░░░░░░░░░░</span>   41%
+Embedding corpus → qdrant              <span class="bar">█████░░░░░░░░░░░░░░░░░░░░░░░░░</span>   22%
+Running eval suite gsm8k               <span class="bar">███░░░░░░░░░░░░░░░░░░░░░░░░░░░</span>   17%
+
+<span class="dim">── logs ──────────────────────────────── ↑↓ scroll · End = live</span>
+16:33:56 INFO  Streaming completion … 1,204 tokens (38 tok/s)
+16:33:56 DEBUG Zero-copy read 57.3 GB from pod-7/shard-42
+16:33:56 ERROR Vector store timeout (pinecone) · retrying
+16:33:57 INFO  Speculative decoding accepted 59% of drafts
+16:33:57 WARN  Context window 78% full — trimming history
+
+<span class="dim">── ✔ 9 tasks done · 9,519 tokens streamed · 2 retries · Ctrl+C/q to stop ──────</span></div>
+
+  <h2>Install</h2>
+  <p>With Go (any platform):</p>
+  <pre><code>go install github.com/alfajrimutawadhi/fakeloading@latest</code></pre>
+  <p>Or grab a prebuilt binary for macOS, Linux, or Windows from the
+     <a href="https://github.com/alfajrimutawadhi/fakeloading/releases/latest">releases page</a>.</p>
+
+  <h2>Features</h2>
+  <ul>
+    <li><strong>Infinite or timed runs</strong> — run forever, or exit gracefully after <code>--duration=1h</code></li>
+    <li><strong>Plausible AI-flavored logs</strong> — model weights, token streaming, vector stores, GPU stats, agent tool calls, retries</li>
+    <li><strong>Live progress bars</strong> — 0–5 bars bound to a fake task lifecycle</li>
+    <li><strong>Adjustable speed</strong> — from <code>slow</code> (calm demo) to <code>turbo</code> (chaotic training cluster)</li>
+    <li><strong>Scrollable log panel</strong> — 1,000-line history buffer</li>
+    <li><strong>Cross-platform</strong> — single static binaries for macOS, Linux, and Windows (amd64/arm64)</li>
+  </ul>
+
+  <h2>Usage</h2>
+  <pre><code>fakeloading                          # infinite until Ctrl+C
+fakeloading --duration=1h            # runs for 1 hour, then exits with a summary
+fakeloading -d 1h30m -b 5 -s fast    # 90 minutes, five bars, fast logs
+fakeloading --quiet --no-color       # log lines only, plain text</code></pre>
+
+  <footer>
+    <p><a href="https://github.com/alfajrimutawadhi/fakeloading">github.com/alfajrimutawadhi/fakeloading</a> · MIT License</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,10 +1,12 @@
-# fakeloading
+# fakeloading — fake AI loading screen for your terminal
 
-Fake AI/LLM loading views and process logs for your terminal. Perfect for demos, screencasts, UI mockups, talks, or making it look like your machine is doing something very, very serious.
+Fake AI/LLM loading views and process logs for your terminal. A fake AI loading dashboard with spinner, progress bars, and plausible ML-ops logs — perfect for demos, screencasts, UI mockups, talks, or making it look like your machine is doing something very, very serious.
 
 It also works great as an excuse to go to bed: launch it with `--duration=8h`, let the "AI progress" run overnight, and pretend you were waiting for it to finish while you were sleeping 😂
 
 It renders a realistic "AI work in progress" dashboard: a spinner, live progress bars for fake tasks (model loading, embedding, fine-tuning), and a scrolling log window full of plausible LLM/ML-ops messages.
+
+**Project page:** <https://alfajrimutawadhi.github.io/fakeloading/>
 
 ```
 ai-processing · run 7f3a2c · ⣾        elapsed 00:03:12 · remaining 00:56:48
