@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- AI reasoning/agent activity messages to the log and progress-bar text pools, making the fake run look more like a live LLM chat session:
+  - Progress-bar tasks: `Thinking … step {n}`, `Reasoning over prompt ({tok} tokens)`, `Chain-of-thought tracing ({n}/{k})`, `Planning tool calls ({n} steps)`, `Reflecting on draft · confidence {pct}%`, `Self-correcting response ({n} revisions)`, `Analyzing user intent`, `Retrieving long-term memory`, `Debating {n} hypotheses`, `Verifying answer with {tool}`
+  - Streaming log lines: `Thinking … {tok} tokens of internal monologue`, `Reasoning depth {n} · branch factor {k}`, `Drafting response v{n} · {tok} tokens`, `Evaluating {n} candidate answers`, `Reconsidering approach · {n} steps backtracked`, and more
+- All existing log/task templates remain unchanged; the new phrases appear alongside them.
+
 ## [1.0.0] - 2026-12-07
 
 First release.
