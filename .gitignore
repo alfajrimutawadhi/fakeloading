@@ -1,0 +1,6 @@
+bin/
+fakeloading
+fakeloading.exe
+dist/
+*.test
+.DS_Store
